@@ -1,7 +1,7 @@
 
 #Downloads for zipped version
 
-You can download the exe [http://detolly.no/TwitchChat.zip](here). 
+You can download the exe [here](http://detolly.no/TwitchChat.zip). 
 
 ## Beta version
 
